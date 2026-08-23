@@ -1,207 +1,186 @@
 import React from 'react';
 
 export const KjeiLogo: React.FC<{ className?: string }> = ({ className = 'w-24 h-24' }) => {
+  const [imgSrc, setImgSrc] = React.useState('/logo.png');
+
   return (
-    <svg viewBox="0 0 240 300" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
-      {/* Top Golden Wings */}
-      <g id="kjei-wings">
-        <path
-          d="M120 70 C70 20 20 45 5 80 C28 76 58 80 82 95 C52 108 28 128 15 155 C45 142 75 138 98 148 C98 120 105 85 120 70 Z"
-          fill="url(#kjeiGoldWing)"
-          stroke="#B45309"
-          strokeWidth="1.2"
-        />
-        <path
-          d="M120 70 C170 20 220 45 235 80 C212 76 182 80 158 95 C188 108 212 128 225 155 C195 142 165 138 142 148 C142 120 135 85 120 70 Z"
-          fill="url(#kjeiGoldWing)"
-          stroke="#B45309"
-          strokeWidth="1.2"
-        />
-        {/* Sunburst Feather Ribs */}
-        <path d="M120 70 L10 80 M120 75 L30 110 M120 80 L20 145 M120 70 L230 80 M120 75 L210 110 M120 80 L220 145" stroke="#FDE68A" strokeWidth="1" opacity="0.7" />
-      </g>
-
-      {/* Top Deity Head Oval */}
-      <ellipse cx="120" cy="40" rx="22" ry="28" fill="#FFFFFF" stroke="#881337" strokeWidth="2" />
-      <g fill="#881337" transform="translate(104, 18) scale(0.7)">
-        {/* Deity Head Iconography */}
-        <path d="M22 6 C16 6 12 14 12 24 C12 36 18 48 22 52 C26 48 32 36 32 24 C32 14 28 6 22 6 Z" />
-        <path d="M10 16 C6 18 4 26 4 34 C4 42 8 48 12 50 C10 44 8 36 8 30 C8 24 9 18 10 16 Z" />
-        <path d="M34 16 C38 18 40 26 40 34 C40 42 36 48 32 50 C34 44 36 36 36 30 C36 24 35 18 34 16 Z" />
-        {/* Crown Mukut */}
-        <polygon points="22,0 16,10 28,10" fill="#F59E0B" stroke="#B45309" strokeWidth="0.8" />
-      </g>
-
-      {/* Central Crimson Shield */}
-      <path
-        d="M60 62 Q120 48 180 62 L180 165 C180 215 120 242 120 242 C120 242 60 215 60 165 Z"
-        fill="#881337"
-        stroke="#F59E0B"
-        strokeWidth="5"
-      />
-      {/* Inner Gold Shield Border */}
-      <path
-        d="M68 70 Q120 58 172 70 L172 162 C172 205 120 230 120 230 C120 230 68 205 68 162 Z"
-        fill="#7F1D1D"
-        stroke="#FDE68A"
-        strokeWidth="2"
-      />
-
-      {/* Shield Text: KJ'S EDUCATIONAL INSTITUTES */}
-      <text x="120" y="93" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="900" fontFamily="'Montserrat', sans-serif" letterSpacing="0.8">
-        KJ'S
-      </text>
-      <text x="120" y="109" textAnchor="middle" fill="#FFFFFF" fontSize="10" fontWeight="800" fontFamily="'Montserrat', sans-serif" letterSpacing="0.5">
-        EDUCATIONAL
-      </text>
-      <text x="120" y="123" textAnchor="middle" fill="#FFFFFF" fontSize="9.5" fontWeight="800" fontFamily="'Montserrat', sans-serif" letterSpacing="0.5">
-        INSTITUTES
-      </text>
-
-      {/* Center Black Triangle Symbol with Factory / Plant / Tool */}
-      <polygon points="120,132 86,182 154,182" fill="#0B1320" stroke="#F59E0B" strokeWidth="1.5" />
-      {/* Green Plant */}
-      <path d="M120 138 C120 148 122 155 122 165" stroke="#22C55E" strokeWidth="2.5" />
-      <path d="M120 142 C125 140 128 142 126 148 C124 148 122 146 120 145 Z" fill="#22C55E" />
-      <path d="M120 146 C115 144 112 146 114 152 C116 152 118 150 120 149 Z" fill="#22C55E" />
-      {/* Yellow Gear & Factory Chimney */}
-      <path d="M112 162 L120 162 L120 178 L112 178 Z" fill="#F59E0B" />
-      <path d="M128 166 L138 166 L138 178 L128 178 Z" fill="#FFFFFF" opacity="0.9" />
-      <path d="M138 170 L146 170 L146 178 L138 178 Z" fill="#FFFFFF" opacity="0.7" />
-
-      {/* KJEI Bold Acronym */}
-      <text x="120" y="204" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900" fontFamily="'Montserrat', sans-serif" letterSpacing="1.2">
-        KJEI
-      </text>
-
-      {/* Symmetrical Heraldic Lions (Yellow body, Red Mane) */}
-      {/* Left Lion */}
-      <g transform="translate(18, 208) scale(0.55)">
-        <path d="M10 40 C10 25 25 10 45 10 C60 10 70 20 75 35 C85 30 110 32 115 50 C115 65 100 70 85 70 L20 70 C10 70 10 55 10 40 Z" fill="#F59E0B" />
-        <path d="M35 15 C30 15 25 25 25 40 C25 55 35 65 50 65 C45 50 45 30 35 15 Z" fill="#881337" />
-        <circle cx="65" cy="24" r="3.5" fill="#000000" />
-      </g>
-      {/* Right Lion */}
-      <g transform="translate(222, 208) scale(-0.55, 0.55)">
-        <path d="M10 40 C10 25 25 10 45 10 C60 10 70 20 75 35 C85 30 110 32 115 50 C115 65 100 70 85 70 L20 70 C10 70 10 55 10 40 Z" fill="#F59E0B" />
-        <path d="M35 15 C30 15 25 25 25 40 C25 55 35 65 50 65 C45 50 45 30 35 15 Z" fill="#881337" />
-        <circle cx="65" cy="24" r="3.5" fill="#000000" />
-      </g>
-
-      {/* Sanskrit Ribbon Banner at bottom */}
-      <path
-        d="M25 272 L50 258 L190 258 L215 272 L198 288 L180 276 L60 276 L42 288 Z"
-        fill="#881337"
-        stroke="#F59E0B"
-        strokeWidth="1.8"
-      />
-      <text
-        x="120"
-        y="270"
-        textAnchor="middle"
-        fill="#FFFFFF"
-        fontSize="7.8"
-        fontWeight="bold"
-        fontFamily="'Montserrat', 'Noto Sans Devanagari', sans-serif"
-        letterSpacing="0.4"
-      >
-        ॥ न हि ज्ञानेन सदृशं पवित्रमिह विद्यते ॥
-      </text>
-
-      <defs>
-        <linearGradient id="kjeiGoldWing" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#FDE68A" />
-          <stop offset="40%" stopColor="#F59E0B" />
-          <stop offset="100%" stopColor="#B45309" />
-        </linearGradient>
-      </defs>
-    </svg>
+    <img
+      src={imgSrc}
+      alt="KJ's Educational Institutes Logo"
+      onError={() => setImgSrc('/logo.svg')}
+      className={`${className} object-contain`}
+      referrerPolicy="no-referrer"
+    />
   );
 };
 
 export const ECellTaeLogo: React.FC<{ className?: string; darkTheme?: boolean }> = ({
-  className = 'w-32 h-20',
-  darkTheme = false,
+  className = 'w-20 sm:w-24 h-auto max-h-18 sm:max-h-20',
 }) => {
+  const [imgSrc, setImgSrc] = React.useState('/ecell-logo.png');
+
   return (
-    <svg viewBox="0 0 200 160" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
-      {/* Crescent Moon Swoosh */}
-      <path
-        d="M100 14 C65 14 38 38 38 68 C38 88 50 102 68 110 C80 95 95 82 115 72 C90 78 72 90 62 105 C50 98 44 86 44 70 C44 44 68 22 98 22 C125 22 146 40 148 64 C132 52 112 44 92 40 C114 44 135 55 152 70 C154 55 148 38 135 27 C125 18 112 14 100 14 Z"
-        fill={darkTheme ? '#FFFFFF' : '#0B1320'}
+    <div className="relative rounded-xl overflow-hidden bg-black p-1 shadow-md border-2 border-amber-500/40 flex items-center justify-center">
+      <img
+        src={imgSrc}
+        alt="E-Cell TAE Logo"
+        onError={() => setImgSrc('/ecell-logo.svg')}
+        className={`${className} object-contain`}
+        referrerPolicy="no-referrer"
       />
-
-      {/* Main Solid Crescent Base */}
-      <path
-        d="M96 20 C62 20 40 45 40 75 C40 98 56 116 80 120 C65 110 56 94 56 76 C56 52 74 32 98 32 C124 32 144 50 146 75 C150 45 128 20 96 20 Z"
-        fill={darkTheme ? '#FFFFFF' : '#0B1320'}
-      />
-
-      {/* Dynamic Diagonal Rocket Blast Trail */}
-      <path
-        d="M30 128 L152 35"
-        stroke="#FF5500"
-        strokeWidth="6"
-        strokeLinecap="round"
-      />
-      <polygon points="144,30 162,20 154,38 148,34" fill="#FF5500" />
-      <polygon points="148,32 165,18 158,39" fill="#EA580C" />
-
-      {/* Text "E-Cell" */}
-      <text
-        x="100"
-        y="136"
-        textAnchor="middle"
-        fill={darkTheme ? '#FFFFFF' : '#0B1320'}
-        fontSize="22"
-        fontWeight="900"
-        fontFamily="'Montserrat', sans-serif"
-        letterSpacing="0.5"
-      >
-        E-Cell
-      </text>
-
-      {/* Text "TAE" */}
-      <text
-        x="100"
-        y="156"
-        textAnchor="middle"
-        fill={darkTheme ? '#FFFFFF' : '#000000'}
-        fontSize="22"
-        fontWeight="900"
-        fontFamily="'Montserrat', sans-serif"
-        letterSpacing="2"
-      >
-        TAE
-      </text>
-    </svg>
+    </div>
   );
 };
 
-export const GraduationCapIcon: React.FC<{ className?: string }> = ({ className = 'w-16 h-12' }) => {
+export const GraduationCapIcon: React.FC<{ className?: string }> = ({ className = 'w-24 h-16' }) => {
   return (
-    <svg viewBox="0 0 120 80" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
-      {/* Top Graduation Cap */}
-      <polygon points="60,8 108,24 60,40 12,24" fill="#143240" stroke="#F59E0B" strokeWidth="2.5" />
-      <polygon points="60,13 100,24 60,35 20,24" fill="#0A192F" />
-      {/* Cap Skull Base */}
-      <path d="M32 30 L32 44 C32 54 88 54 88 44 L88 30 C78 36 68 38 60 38 C52 38 42 36 32 30 Z" fill="#143240" stroke="#F59E0B" strokeWidth="1.8" />
-      {/* Gold Tassel */}
-      <path d="M60 24 Q82 26 94 38" stroke="#F59E0B" strokeWidth="2.5" fill="none" strokeLinecap="round" />
-      <circle cx="94" cy="38" r="3.5" fill="#D97706" />
-      <path d="M94 41 L91 56 L97 56 Z" fill="#F59E0B" />
+    <svg viewBox="0 0 160 110" className={className} fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        {/* Rich Metallic Gold Gradient for the Book Pages */}
+        <linearGradient id="goldBookGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#FFF3B0" />
+          <stop offset="30%" stopColor="#F59E0B" />
+          <stop offset="70%" stopColor="#D97706" />
+          <stop offset="100%" stopColor="#92400E" />
+        </linearGradient>
+        <linearGradient id="goldPageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+          <stop offset="0%" stopColor="#FEF3C7" />
+          <stop offset="50%" stopColor="#FDE68A" />
+          <stop offset="100%" stopColor="#F59E0B" />
+        </linearGradient>
+        <linearGradient id="navyCapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#1E293B" />
+          <stop offset="50%" stopColor="#0F172A" />
+          <stop offset="100%" stopColor="#020617" />
+        </linearGradient>
+      </defs>
 
-      {/* Open Book Wings / Pages Underneath */}
+      {/* ==================== 1. OPEN GOLDEN BOOK WINGS / PAGES ==================== */}
+      {/* Lower Spine / Base Book Cover */}
       <path
-        d="M25 58 Q60 52 60 68 Q60 52 95 58 L95 64 Q60 58 60 74 Q60 58 25 64 Z"
-        fill="#F59E0B"
-        stroke="#B45309"
-        strokeWidth="1.2"
+        d="M 22 88
+           C 50 78, 72 78, 80 84
+           C 88 78, 110 78, 138 88
+           L 134 94
+           C 108 84, 88 84, 80 90
+           C 72 84, 52 84, 26 94 Z"
+        fill="url(#goldBookGrad)"
+      />
+
+      {/* Left Book Page Layers (Fan-spread leaves) */}
+      <path
+        d="M 25 84
+           C 48 72, 70 72, 80 78
+           L 80 82
+           C 70 76, 48 76, 25 88 Z"
+        fill="url(#goldPageGrad)"
+        stroke="#D97706"
+        strokeWidth="0.8"
       />
       <path
-        d="M28 62 Q60 56 60 70 Q60 56 92 62 L92 66 Q60 60 60 74 Q60 60 28 66 Z"
-        fill="#FDE68A"
+        d="M 30 78
+           C 52 66, 72 68, 80 74
+           L 80 78
+           C 72 72, 52 70, 30 82 Z"
+        fill="#FFFBEB"
+        stroke="#F59E0B"
+        strokeWidth="0.8"
       />
+      <path
+        d="M 36 72
+           C 55 62, 72 64, 80 70
+           L 80 74
+           C 72 68, 55 66, 36 76 Z"
+        fill="#FFFFFF"
+        stroke="#D97706"
+        strokeWidth="0.7"
+      />
+
+      {/* Right Book Page Layers (Fan-spread leaves) */}
+      <path
+        d="M 135 84
+           C 112 72, 90 72, 80 78
+           L 80 82
+           C 90 76, 112 76, 135 88 Z"
+        fill="url(#goldPageGrad)"
+        stroke="#D97706"
+        strokeWidth="0.8"
+      />
+      <path
+        d="M 130 78
+           C 108 66, 88 68, 80 74
+           L 80 78
+           C 88 72, 108 70, 130 82 Z"
+        fill="#FFFBEB"
+        stroke="#F59E0B"
+        strokeWidth="0.8"
+      />
+      <path
+        d="M 124 72
+           C 105 62, 88 64, 80 70
+           L 80 74
+           C 88 68, 105 66, 124 76 Z"
+        fill="#FFFFFF"
+        stroke="#D97706"
+        strokeWidth="0.7"
+      />
+
+      {/* Center Spine Divider */}
+      <line x1="80" y1="68" x2="80" y2="88" stroke="#B45309" strokeWidth="1.5" />
+
+      {/* ==================== 2. GRADUATION MORTARBOARD CAP ==================== */}
+      {/* Cap Skull Skullband Base */}
+      <path
+        d="M 52 44
+           L 52 56
+           C 52 66, 108 66, 108 56
+           L 108 44
+           C 98 50, 88 52, 80 52
+           C 72 52, 62 50, 52 44 Z"
+        fill="url(#navyCapGrad)"
+        stroke="#F59E0B"
+        strokeWidth="1.5"
+      />
+      
+      {/* Skull Base Highlight Rim */}
+      <path
+        d="M 54 55
+           C 62 62, 98 62, 106 55"
+        stroke="#38BDF8"
+        strokeWidth="1"
+        strokeOpacity="0.4"
+        fill="none"
+      />
+
+      {/* Top Diamond Rhombus / Cap Board */}
+      <polygon
+        points="80,14 136,36 80,56 24,36"
+        fill="url(#navyCapGrad)"
+        stroke="#F59E0B"
+        strokeWidth="2.5"
+      />
+      {/* Inner Depth Edge */}
+      <polygon
+        points="80,18 128,36 80,52 32,36"
+        fill="#0B132B"
+      />
+
+      {/* Cap Center Gold Button */}
+      <circle cx="80" cy="35" r="4.5" fill="url(#goldBookGrad)" stroke="#78350F" strokeWidth="0.8" />
+
+      {/* Tassel Ribbon draping down right */}
+      <path
+        d="M 80 35
+           C 105 36, 118 48, 122 62"
+        stroke="#F59E0B"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        fill="none"
+      />
+      {/* Tassel Ring & Fringe */}
+      <circle cx="122" cy="62" r="3.5" fill="#D97706" />
+      <polygon points="122,64 117,82 127,82" fill="url(#goldBookGrad)" stroke="#92400E" strokeWidth="0.5" />
+      <line x1="122" y1="65" x2="122" y2="82" stroke="#78350F" strokeWidth="1" />
     </svg>
   );
 };

@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 540" width="100%" height="100%">
+  <defs>
+    <!-- Rich Golden Wing & Accent Gradients -->
+    <linearGradient id="goldGradientMain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFDF00" />
+      <stop offset="35%" stop-color="#F5B300" />
+      <stop offset="70%" stop-color="#DE9100" />
+      <stop offset="100%" stop-color="#B87300" />
+    </linearGradient>
+    <linearGradient id="wingGradL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE033" />
+      <stop offset="30%" stop-color="#F5A800" />
+      <stop offset="75%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </linearGradient>
+    <linearGradient id="wingGradR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE033" />
+      <stop offset="30%" stop-color="#F5A800" />
+      <stop offset="75%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </linearGradient>
+    <!-- Maroon Shield Gradient -->
+    <linearGradient id="maroonShieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#881320" />
+      <stop offset="50%" stop-color="#760E18" />
+      <stop offset="100%" stop-color="#5A080F" />
+    </linearGradient>
+    <!-- Ribbon Gradient -->
+    <linearGradient id="maroonRibbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#881320" />
+      <stop offset="100%" stop-color="#54070D" />
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== 1. GOLDEN SPREAD WINGS ==================== -->
+  <!-- Left Wing -->
+  <g id="left-wing">
+    <path d="M 210,95 L 8,8 C 65,34 125,58 185,92 Z" fill="url(#wingGradL)" />
+    <path d="M 210,95 L 24,32 C 82,54 136,74 190,96 Z" fill="url(#wingGradL)" />
+    <path d="M 210,95 L 42,56 C 96,74 148,88 195,100 Z" fill="url(#wingGradL)" />
+    <path d="M 210,95 L 62,80 C 110,94 158,102 200,105 Z" fill="url(#wingGradL)" />
+    <path d="M 210,95 L 88,104 C 128,112 168,114 205,108 Z" fill="url(#wingGradL)" />
+    <!-- Feather Rib Grooves -->
+    <path d="M 210,95 L 8,8 M 210,95 L 24,32 M 210,95 L 42,56 M 210,95 L 62,80 M 210,95 L 88,104" stroke="#9A3412" stroke-width="1.5" opacity="0.65" fill="none" />
+  </g>
+
+  <!-- Right Wing -->
+  <g id="right-wing">
+    <path d="M 210,95 L 412,8 C 355,34 295,58 235,92 Z" fill="url(#wingGradR)" />
+    <path d="M 210,95 L 396,32 C 338,54 284,74 230,96 Z" fill="url(#wingGradR)" />
+    <path d="M 210,95 L 378,56 C 324,74 272,88 225,100 Z" fill="url(#wingGradR)" />
+    <path d="M 210,95 L 358,80 C 310,94 262,102 220,105 Z" fill="url(#wingGradR)" />
+    <path d="M 210,95 L 332,104 C 292,112 252,114 215,108 Z" fill="url(#wingGradR)" />
+    <!-- Feather Rib Grooves -->
+    <path d="M 210,95 L 412,8 M 210,95 L 396,32 M 210,95 L 378,56 M 210,95 L 358,80 M 210,95 L 332,104" stroke="#9A3412" stroke-width="1.5" opacity="0.65" fill="none" />
+  </g>
+
+  <!-- Golden Radiance Fan Rays at base of Wings -->
+  <g stroke="#F5A800" stroke-width="2.5" opacity="0.85">
+    <line x1="210" y1="95" x2="160" y2="108" />
+    <line x1="210" y1="95" x2="175" y2="114" />
+    <line x1="210" y1="95" x2="190" y2="118" />
+    <line x1="210" y1="95" x2="260" y2="108" />
+    <line x1="210" y1="95" x2="245" y2="114" />
+    <line x1="210" y1="95" x2="230" y2="118" />
+  </g>
+
+  <!-- ==================== 2. DEITY OVAL MEDALLION ==================== -->
+  <ellipse cx="210" cy="52" rx="36" ry="46" fill="#FFFFFF" stroke="#881320" stroke-width="3.5" />
+  
+  <!-- Lord Brahma / Triple Deity Iconography in Maroon Ink -->
+  <g stroke="#881320" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Mukut / Ornate Tiered Crown -->
+    <path d="M 192,26 Q 210,12 228,26 L 230,36 Q 210,30 190,36 Z" fill="#F5A800" stroke="#881320" stroke-width="1.6" />
+    <path d="M 201,22 Q 210,14 219,22" stroke="#881320" stroke-width="1.6" />
+    <circle cx="210" cy="18" r="2.8" fill="#881320" />
+
+    <!-- Center Face Features -->
+    <path d="M 200,42 Q 205,40 210,42 Q 215,40 220,42" />
+    <ellipse cx="210" cy="41" rx="1.4" ry="2.4" fill="#881320" />
+    <!-- Eyes -->
+    <path d="M 201,45 Q 205,49 209,45" />
+    <path d="M 211,45 Q 215,49 219,45" />
+    <!-- Nose & Lips -->
+    <path d="M 210,43 L 210,52 L 212,53 L 208,53" />
+    <path d="M 205,57 Q 210,60 215,57" stroke-width="1.8" />
+    <!-- Jaw Contour -->
+    <path d="M 198,48 C 198,66 204,74 210,74 C 216,74 222,66 222,48" />
+
+    <!-- Left & Right Profile Faces -->
+    <path d="M 191,42 C 183,48 183,60 191,66" />
+    <path d="M 186,50 Q 189,52 191,50" />
+    <path d="M 229,42 C 237,48 237,60 229,66" />
+    <path d="M 234,50 Q 231,52 229,50" />
+    <!-- Ear Ornaments -->
+    <circle cx="187" cy="56" r="2.2" fill="#881320" />
+    <circle cx="233" cy="56" r="2.2" fill="#881320" />
+  </g>
+
+  <!-- ==================== 3. MAIN MAROON SHIELD ==================== -->
+  <!-- Outer Gold Shield Frame -->
+  <path
+    d="M 96,104 Q 210,78 324,104 L 324,288 C 324,374 210,432 210,432 C 210,432 96,374 96,288 Z"
+    fill="url(#maroonShieldGrad)"
+    stroke="url(#goldGradientMain)"
+    stroke-width="10.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inset Gold Pinstripe -->
+  <path
+    d="M 110,116 Q 210,94 310,116 L 310,282 C 310,360 210,414 210,414 C 210,414 110,360 110,282 Z"
+    fill="none"
+    stroke="#FDE68A"
+    stroke-width="2.2"
+    opacity="0.9"
+  />
+
+  <!-- ==================== 4. SHIELD TYPOGRAPHY ==================== -->
+  <g text-anchor="middle" fill="#FFFFFF" font-family="'Montserrat', 'Arial Black', sans-serif">
+    <!-- "KJ'S" -->
+    <text x="210" y="162" font-size="30" font-weight="900" letter-spacing="1.8">
+      KJ'S
+    </text>
+    <!-- "EDUCATIONAL" -->
+    <text x="210" y="194" font-size="22" font-weight="800" letter-spacing="1.4">
+      EDUCATIONAL
+    </text>
+    <!-- "INSTITUTES" -->
+    <text x="210" y="222" font-size="20.5" font-weight="800" letter-spacing="1.4">
+      INSTITUTES
+    </text>
+  </g>
+
+  <!-- ==================== 5. CENTER BLACK TRIANGLE EMBLEM ==================== -->
+  <polygon
+    points="210,236 138,322 282,322"
+    fill="#0B1320"
+    stroke="url(#goldGradientMain)"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Green Sprout at apex -->
+  <g id="plant-sprout">
+    <line x1="210" y1="248" x2="210" y2="272" stroke="#22C55E" stroke-width="4" stroke-linecap="round" />
+    <path d="M 210,240 C 205,244 205,253 210,256 C 215,253 215,244 210,240 Z" fill="#22C55E" />
+    <path d="M 210,250 C 201,246 195,252 198,260 C 204,261 208,256 210,250 Z" fill="#22C55E" />
+    <path d="M 210,250 C 219,246 225,252 222,260 C 216,261 212,256 210,250 Z" fill="#22C55E" />
+  </g>
+
+  <!-- Left: Compass / Caliper Shears -->
+  <g stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <circle cx="174" cy="296" r="5.5" fill="#0B1320" />
+    <circle cx="167" cy="306" r="5.5" fill="#0B1320" />
+    <path d="M 174,296 L 190,278" />
+    <path d="M 167,306 L 192,278" />
+  </g>
+
+  <!-- Center-Right: Industrial Factory & Chimney -->
+  <g id="factory-emblem">
+    <path d="M 218,272 L 218,318 L 270,318 L 270,302 L 257,302 L 257,290 L 244,300 L 231,290 L 231,272 Z" fill="#FFFFFF" opacity="0.95" />
+    <rect x="220" y="274" width="9" height="42" fill="#F59E0B" />
+    <rect x="235" y="300" width="7" height="15" fill="#0B1320" />
+    <rect x="248" y="304" width="7" height="11" fill="#0B1320" />
+    <rect x="259" y="304" width="7" height="11" fill="#0B1320" />
+  </g>
+
+  <!-- Center Divider Spear -->
+  <rect x="208" y="270" width="4.5" height="50" fill="#FFFFFF" stroke="#0B1320" stroke-width="0.8" />
+
+  <!-- Shield Base Acronym: KJEI -->
+  <text
+    x="210"
+    y="374"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="38"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', sans-serif"
+    letter-spacing="3"
+  >
+    KJEI
+  </text>
+
+  <!-- ==================== 6. HERALDIC GOLDEN LIONS ==================== -->
+  <!-- Left Lion -->
+  <g id="left-lion" transform="translate(4, 368)">
+    <path
+      d="M 10,75 C 10,65 30,55 55,55 C 80,55 100,68 115,75 C 130,82 155,80 170,90 C 185,98 195,110 195,118 L 35,118 C 15,118 10,95 10,75 Z"
+      fill="url(#goldGradientMain)"
+    />
+    <path d="M 30,110 C 20,110 10,112 5,118 L 45,118 C 45,112 38,110 30,110 Z" fill="#D97706" />
+    <path d="M 50,110 C 42,110 35,112 30,118 L 65,118 C 65,112 58,110 50,110 Z" fill="#D97706" />
+    <path
+      d="M 55,55 C 50,35 65,15 80,12 C 95,8 115,22 120,40 C 122,55 110,72 90,75 C 75,78 60,70 55,55 Z"
+      fill="#881320"
+    />
+    <path d="M 68,30 C 60,45 62,65 78,72 C 85,60 85,42 75,30 Z" fill="#5A080F" />
+    <path
+      d="M 55,38 C 45,35 42,42 48,50 C 40,50 38,58 45,62 C 48,64 56,62 60,55 C 65,48 62,40 55,38 Z"
+      fill="#FFDF00"
+    />
+    <polygon points="68,26 62,36 72,36" fill="#881320" />
+    <circle cx="56" cy="46" r="3" fill="#000000" />
+    <path d="M 185,100 C 192,85 190,70 178,65 C 172,62 165,68 170,74 C 176,80 180,90 185,100 Z" fill="#881320" />
+  </g>
+
+  <!-- Right Lion (Symmetrical Mirrored) -->
+  <g id="right-lion" transform="translate(416, 368) scale(-1, 1)">
+    <path
+      d="M 10,75 C 10,65 30,55 55,55 C 80,55 100,68 115,75 C 130,82 155,80 170,90 C 185,98 195,110 195,118 L 35,118 C 15,118 10,95 10,75 Z"
+      fill="url(#goldGradientMain)"
+    />
+    <path d="M 30,110 C 20,110 10,112 5,118 L 45,118 C 45,112 38,110 30,110 Z" fill="#D97706" />
+    <path d="M 50,110 C 42,110 35,112 30,118 L 65,118 C 65,112 58,110 50,110 Z" fill="#D97706" />
+    <path
+      d="M 55,55 C 50,35 65,15 80,12 C 95,8 115,22 120,40 C 122,55 110,72 90,75 C 75,78 60,70 55,55 Z"
+      fill="#881320"
+    />
+    <path d="M 68,30 C 60,45 62,65 78,72 C 85,60 85,42 75,30 Z" fill="#5A080F" />
+    <path
+      d="M 55,38 C 45,35 42,42 48,50 C 40,50 38,58 45,62 C 48,64 56,62 60,55 C 65,48 62,40 55,38 Z"
+      fill="#FFDF00"
+    />
+    <polygon points="68,26 62,36 72,36" fill="#881320" />
+    <circle cx="56" cy="46" r="3" fill="#000000" />
+    <path d="M 185,100 C 192,85 190,70 178,65 C 172,62 165,68 170,74 C 176,80 180,90 185,100 Z" fill="#881320" />
+  </g>
+
+  <!-- ==================== 7. SANSKRIT MOTTO BANNER ==================== -->
+  <g id="bottom-banner">
+    <!-- Ribbon Tail Ends -->
+    <polygon points="34,510 66,484 66,528 34,528 48,518" fill="#54070D" />
+    <polygon points="386,510 354,484 354,528 386,528 372,518" fill="#54070D" />
+
+    <!-- Ribbon Central Box -->
+    <rect
+      x="62"
+      y="488"
+      width="296"
+      height="36"
+      fill="url(#maroonRibbonGrad)"
+      stroke="url(#goldGradientMain)"
+      stroke-width="2.5"
+      rx="3"
+    />
+
+    <!-- Devnagari Inscription -->
+    <text
+      x="210"
+      y="512"
+      text-anchor="middle"
+      fill="#FFFFFF"
+      font-size="13.5"
+      font-weight="bold"
+      font-family="'Montserrat', 'Noto Sans Devanagari', sans-serif"
+      letter-spacing="0.6"
+    >
+      ॥ न हि ज्ञानेन सदृशं पवित्रमिह विद्यते ॥
+    </text>
+  </g>
+</svg>

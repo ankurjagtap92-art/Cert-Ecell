@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rocketTrailGradTrans" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3700" />
+      <stop offset="50%" stop-color="#FF5722" />
+      <stop offset="100%" stop-color="#FF6E40" />
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== 1. WHITE CELESTIAL CRESCENT / SPHERE ==================== -->
+  <g id="white-orbit-sphere">
+    <path
+      d="M 238,44
+         C 168,44 112,96 108,160
+         C 105,198 126,232 158,248
+         C 188,230 226,186 254,136
+         C 214,152 172,174 146,198
+         C 136,180 134,154 144,132
+         C 158,96 195,72 238,74
+         C 280,76 312,102 324,142
+         C 320,96 284,54 238,44 Z"
+      fill="#FFFFFF"
+    />
+    <path
+      d="M 254,136
+         C 216,192 160,238 98,276
+         C 156,246 220,202 268,150
+         C 292,176 308,214 286,254
+         C 320,228 336,182 324,138
+         C 306,118 280,126 254,136 Z"
+      fill="#FFFFFF"
+    />
+  </g>
+
+  <!-- ==================== 2. ORANGE ROCKET & PROPULSION BEAM ==================== -->
+  <polygon
+    points="96,276 358,68 350,62 90,270"
+    fill="url(#rocketTrailGradTrans)"
+  />
+  <polygon
+    points="98,278 364,72 358,68 94,274"
+    fill="url(#rocketTrailGradTrans)"
+  />
+
+  <g transform="translate(352, 48) rotate(42)">
+    <path
+      d="M 0,-26
+         C 7,-16 9,2 9,16
+         L -9,16
+         C -9,2 -7,-16 0,-26 Z"
+      fill="#FF5722"
+    />
+    <path
+      d="M -9,4
+         L -18,16
+         L -9,16 Z"
+      fill="#FF3700"
+    />
+    <path
+      d="M 9,4
+         L 18,16
+         L 9,16 Z"
+      fill="#FF3700"
+    />
+    <polygon points="0,-26 -3,-14 3,-14" fill="#FFA07A" />
+  </g>
+
+  <!-- ==================== 3. TYPOGRAPHY ==================== -->
+  <text
+    x="250"
+    y="336"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="52"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', sans-serif"
+    letter-spacing="1.5"
+  >
+    E-Cell
+  </text>
+  <text
+    x="250"
+    y="392"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="52"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', sans-serif"
+    letter-spacing="6"
+  >
+    TAE
+  </text>
+</svg>

@@ -27,7 +27,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="flex items-center gap-2.5">
               <KjeiLogoImg className="w-12 h-14 transition-transform group-hover:scale-105" />
               <div className="w-[1.5px] h-9 bg-slate-200 hidden sm:block" />
-              <ECellTaeCircleLogo className="w-12 h-12 hidden sm:flex transition-transform group-hover:scale-105" />
+              <ECellTaeCircleLogo className="w-11 h-11 hidden sm:flex transition-transform group-hover:scale-105" />
             </div>
 
             <div className="flex flex-col">

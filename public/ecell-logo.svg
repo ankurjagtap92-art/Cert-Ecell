@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="100%" height="100%">
+  <!-- Solid Black Background with Rounded Corners -->
+  <rect width="500" height="420" fill="#000000" rx="16" />
+
+  <!-- ==================== WHITE PLANETARY CRESCENT SWOOSH ==================== -->
+  <g id="planetary-orb" fill="#FFFFFF">
+    <!-- Upper Dome Orb Portion -->
+    <path
+      d="M 235,46
+         C 155,46 120,105 122,168
+         C 123,196 142,228 174,250
+         L 318,128
+         C 304,82 272,46 235,46 Z"
+    />
+    <!-- Lower Swoosh Crescent -->
+    <path
+      d="M 235,46
+         C 150,46 118,108 120,172
+         C 122,205 142,238 175,260
+         C 220,224 280,172 340,122
+         C 310,138 260,165 215,195
+         C 198,182 194,162 198,142
+         C 208,98 252,72 305,78
+         C 352,84 384,120 392,168
+         C 382,215 352,266 270,314
+         C 314,304 350,278 376,240
+         C 394,212 400,176 394,140
+         C 380,88 325,46 235,46 Z"
+    />
+    <!-- Bottom Hook / Tail of the Crescent -->
+    <path
+      d="M 340,122
+         C 285,178 220,240 105,296
+         C 200,254 290,195 365,116
+         C 394,150 404,204 372,258
+         C 348,294 314,312 270,314
+         C 330,306 376,270 394,216
+         C 406,176 398,136 372,102
+         C 358,84 344,104 340,122 Z"
+    />
+  </g>
+
+  <!-- ==================== ORANGE PROPULSION TRAIL & ROCKET SHIP ==================== -->
+  <!-- Diagonal Exhaust Thrust Line -->
+  <polygon
+    points="105,296 414,76 404,66 98,288"
+    fill="#FF5500"
+  />
+
+  <!-- Rocket Ship at Upper Right Apex (Pointing ~45 degrees) -->
+  <g transform="translate(426, 54) rotate(42)">
+    <!-- Fuselage Body -->
+    <path
+      d="M 0,-34
+         C 9,-20 13,6 13,24
+         L -13,24
+         C -13,6 -9,-20 0,-34 Z"
+      fill="#FF5500"
+    />
+    <!-- Left Swept Wing -->
+    <path
+      d="M -13,6
+         L -26,26
+         L -13,24 Z"
+      fill="#FF5500"
+    />
+    <!-- Right Swept Wing -->
+    <path
+      d="M 13,6
+         L 26,26
+         L 13,24 Z"
+      fill="#FF5500"
+    />
+  </g>
+
+  <!-- ==================== TYPOGRAPHY: E-Cell TAE ==================== -->
+  <!-- "E-Cell" -->
+  <text
+    x="250"
+    y="354"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="54"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', -apple-system, sans-serif"
+    letter-spacing="1.5"
+  >
+    E-Cell
+  </text>
+
+  <!-- "TAE" -->
+  <text
+    x="250"
+    y="404"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="50"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', -apple-system, sans-serif"
+    letter-spacing="5"
+  >
+    TAE
+  </text>
+</svg>

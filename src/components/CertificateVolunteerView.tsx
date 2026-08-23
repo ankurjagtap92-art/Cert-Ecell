@@ -104,7 +104,7 @@ export const CertificateVolunteerView = React.forwardRef<HTMLDivElement, Certifi
         <div className="relative z-20 w-full h-full flex flex-col justify-between p-8 sm:p-10 md:p-12 text-center">
           {/* Header Row: Left KJEI Logo, Right E-Cell TAE Logo */}
           <div className="flex items-center justify-between px-3 sm:px-8">
-            <div className="flex items-center justify-center w-28 sm:w-36">
+            <div className="flex items-center justify-start w-28 sm:w-36">
               <KjeiLogo className="w-24 sm:w-28 h-auto" />
             </div>
 
@@ -112,8 +112,8 @@ export const CertificateVolunteerView = React.forwardRef<HTMLDivElement, Certifi
               {/* Optional top spacer or decorative emblem */}
             </div>
 
-            <div className="flex items-center justify-center w-28 sm:w-36">
-              <ECellTaeLogo className="w-28 sm:w-32 h-auto" />
+            <div className="flex items-center justify-end w-28 sm:w-36">
+              <ECellTaeLogo className="w-20 sm:w-24 h-auto max-h-18" />
             </div>
           </div>
 

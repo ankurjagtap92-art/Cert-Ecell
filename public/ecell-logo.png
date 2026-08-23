@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <!-- Solid Black Background as in provided logo -->
+  <rect width="800" height="600" fill="#000000" rx="12" />
+
+  <!-- ==================== TOP WHITE PLANETARY SWOOSH ==================== -->
+  <!-- Upper Smooth Dome (above the rocket line) -->
+  <path
+    d="M 395,95
+       C 310,95 272,165 275,225
+       C 277,255 292,282 315,302
+       L 495,160
+       C 485,120 445,95 395,95 Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Main Crescent & Lower Swoosh Body -->
+  <path
+    d="M 395,92
+       C 300,92 272,165 274,228
+       C 275,258 290,285 315,304
+       C 355,272 410,225 470,178
+       C 440,195 390,220 340,248
+       C 325,232 322,212 326,192
+       C 336,145 382,118 438,124
+       C 488,130 522,168 532,220
+       C 525,268 495,320 415,368
+       C 460,358 495,332 522,295
+       C 542,265 548,225 542,185
+       C 530,132 478,92 395,92 Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- Lower Crescent Horn curving inwards -->
+  <path
+    d="M 470,178
+       C 420,230 350,290 235,348
+       C 330,305 425,245 498,170
+       C 528,205 540,260 505,315
+       C 480,352 445,368 415,368
+       C 475,360 520,325 540,270
+       C 555,228 546,180 520,145
+       C 495,125 475,150 470,178 Z"
+    fill="#FFFFFF"
+  />
+
+  <!-- ==================== ORANGE ROCKET & PROPULSION BEAM ==================== -->
+  <!-- Dynamic Exhaust Trail crossing diagonally from bottom-left to top-right -->
+  <polygon
+    points="235,348 558,125 546,115 228,340"
+    fill="#FF5500"
+  />
+
+  <!-- Rocket Ship at Upper Right Apex -->
+  <!-- Pointed sleek rocket fuselage pointing ~40 deg -->
+  <g transform="translate(575, 95) rotate(42)">
+    <!-- Main Body Fuselage -->
+    <path
+      d="M 0,-36
+         C 10,-22 14,5 14,24
+         L -14,24
+         C -14,5 -10,-22 0,-36 Z"
+      fill="#FF5500"
+    />
+    <!-- Left Swept Fin -->
+    <path
+      d="M -14,6
+         L -28,26
+         L -14,24 Z"
+      fill="#FF5500"
+    />
+    <!-- Right Swept Fin -->
+    <path
+      d="M 14,6
+         L 28,26
+         L 14,24 Z"
+      fill="#FF5500"
+    />
+    <!-- Rear exhaust nozzle indent -->
+    <polygon points="0,18 -8,25 8,25" fill="#E64A00" />
+  </g>
+
+  <!-- ==================== TYPOGRAPHY: E-Cell TAE ==================== -->
+  <!-- "E-Cell" -->
+  <text
+    x="400"
+    y="440"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="62"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', -apple-system, sans-serif"
+    letter-spacing="1.5"
+  >
+    E-Cell
+  </text>
+
+  <!-- "TAE" -->
+  <text
+    x="400"
+    y="515"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-size="64"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', -apple-system, sans-serif"
+    letter-spacing="7"
+  >
+    TAE
+  </text>
+</svg>

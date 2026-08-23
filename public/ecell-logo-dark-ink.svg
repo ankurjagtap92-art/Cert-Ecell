@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" width="100%" height="100%">
+  <defs>
+    <!-- Vibrant Rocket Orange Gradient -->
+    <linearGradient id="rocketTrailGradClean" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF3700" />
+      <stop offset="50%" stop-color="#FF5722" />
+      <stop offset="100%" stop-color="#FF6E40" />
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== 1. DARK PLANET CRESCENT & SWOOSH ==================== -->
+  <g id="planet-crescent" fill="#0B132B">
+    <!-- Upper Dome Crescent -->
+    <path
+      d="M 235,38
+         C 165,38 112,90 108,154
+         C 105,190 126,224 158,240
+         C 188,222 226,178 254,128
+         C 214,144 172,166 146,190
+         C 136,172 134,146 144,124
+         C 158,88 195,64 238,66
+         C 280,68 312,94 324,134
+         C 320,88 282,46 235,38 Z"
+    />
+
+    <!-- Lower Crescent Horn & Orbit Tail -->
+    <path
+      d="M 254,128
+         C 216,184 160,230 96,268
+         C 156,238 220,194 268,142
+         C 292,168 308,206 286,246
+         C 320,220 336,174 324,130
+         C 306,110 280,118 254,128 Z"
+    />
+  </g>
+
+  <!-- ==================== 2. ORANGE PROPULSION BEAM & ROCKET ==================== -->
+  <!-- Diagonal Stream crossing through planet -->
+  <polygon
+    points="96,268 362,56 354,50 90,262"
+    fill="url(#rocketTrailGradClean)"
+  />
+  <polygon
+    points="98,270 368,60 362,56 94,266"
+    fill="url(#rocketTrailGradClean)"
+  />
+
+  <!-- Rocket Ship Silhouette at Trajectory Apex -->
+  <g transform="translate(358, 38) rotate(42)">
+    <!-- Fuselage -->
+    <path
+      d="M 0,-26
+         C 7,-16 9,2 9,16
+         L -9,16
+         C -9,2 -7,-16 0,-26 Z"
+      fill="#FF5722"
+    />
+    <!-- Left Swept Wing -->
+    <path
+      d="M -9,4
+         L -18,16
+         L -9,16 Z"
+      fill="#FF3700"
+    />
+    <!-- Right Swept Wing -->
+    <path
+      d="M 9,4
+         L 18,16
+         L 9,16 Z"
+      fill="#FF3700"
+    />
+    <!-- Highlight Tip -->
+    <polygon points="0,-26 -3,-14 3,-14" fill="#FFA07A" />
+  </g>
+
+  <!-- ==================== 3. TYPOGRAPHY IN DARK INK ==================== -->
+  <!-- "E-Cell" -->
+  <text
+    x="250"
+    y="342"
+    text-anchor="middle"
+    fill="#0B132B"
+    font-size="52"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', -apple-system, sans-serif"
+    letter-spacing="1.5"
+  >
+    E-Cell
+  </text>
+
+  <!-- "TAE" -->
+  <text
+    x="250"
+    y="402"
+    text-anchor="middle"
+    fill="#0B132B"
+    font-size="52"
+    font-weight="900"
+    font-family="'Montserrat', 'Arial Black', -apple-system, sans-serif"
+    letter-spacing="6.5"
+  >
+    TAE
+  </text>
+</svg>

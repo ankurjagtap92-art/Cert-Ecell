@@ -1,9 +1,8 @@
 import React, { useState } from 'react';
-import { KjeiLogo, ECellTaeLogo } from './CertificateLogos';
 
 /**
  * Official K.J. Educational Institutes (KJEI) Logo
- * Uses the uploaded image path with high-fidelity vector SVG fallback so it never renders broken.
+ * Strictly renders the user's authentic provided KJEI crest emblem.
  */
 export const KjeiLogoImg: React.FC<{ className?: string; alt?: string }> = ({
   className = 'w-12 h-14',
@@ -11,13 +10,9 @@ export const KjeiLogoImg: React.FC<{ className?: string; alt?: string }> = ({
 }) => {
   const [hasImgError, setHasImgError] = useState(false);
 
-  if (hasImgError) {
-    return <KjeiLogo className={className} />;
-  }
-
   return (
     <img
-      src="/logo.png"
+      src={hasImgError ? '/logo.svg' : '/logo.png'}
       alt={alt}
       onError={() => setHasImgError(true)}
       className={`${className} object-contain`}
@@ -27,8 +22,8 @@ export const KjeiLogoImg: React.FC<{ className?: string; alt?: string }> = ({
 };
 
 /**
- * Official E-Cell TAE Logo in circular black format
- * Uses the uploaded image with seamless circular dark presentation and vector fallback.
+ * Official E-Cell TAE Logo in circular format
+ * Strictly renders the user's authentic provided E-Cell TAE brand emblem.
  */
 export const ECellTaeCircleLogo: React.FC<{ className?: string; alt?: string }> = ({
   className = 'w-12 h-12',
@@ -38,39 +33,40 @@ export const ECellTaeCircleLogo: React.FC<{ className?: string; alt?: string }> 
 
   return (
     <div
-      className={`relative rounded-full overflow-hidden bg-black flex items-center justify-center p-1.5 shadow-sm border border-slate-900/10 flex-shrink-0 ${className}`}
+      className={`relative rounded-full overflow-hidden bg-black flex items-center justify-center p-1 shadow-sm border-2 border-amber-500/50 flex-shrink-0 ${className}`}
     >
-      {hasImgError ? (
-        <ECellTaeLogo className="w-full h-full" darkTheme={true} />
-      ) : (
-        <img
-          src="/ecell-logo.png"
-          alt={alt}
-          onError={() => setHasImgError(true)}
-          className="w-full h-full object-contain"
-          referrerPolicy="no-referrer"
-        />
-      )}
+      <img
+        src={hasImgError ? '/ecell-logo.svg' : '/ecell-logo.png'}
+        alt={alt}
+        onError={() => setHasImgError(true)}
+        className="w-full h-full object-contain"
+        referrerPolicy="no-referrer"
+      />
     </div>
   );
 };
 
 /**
- * Raw E-Cell TAE Logo with SVG fallback
+ * Raw E-Cell TAE Logo (for dark or light backgrounds)
  */
-export const ECellTaeRawImg: React.FC<{ className?: string; alt?: string }> = ({
+export const ECellTaeRawImg: React.FC<{ className?: string; alt?: string; darkTheme?: boolean }> = ({
   className = 'w-12 h-12',
   alt = 'E-Cell TAE Logo',
+  darkTheme = false,
 }) => {
   const [hasImgError, setHasImgError] = useState(false);
 
-  if (hasImgError) {
-    return <ECellTaeLogo className={className} />;
-  }
-
   return (
     <img
-      src="/ecell-logo.png"
+      src={
+        hasImgError
+          ? darkTheme
+            ? '/ecell-logo.svg'
+            : '/ecell-logo-dark-ink.svg'
+          : darkTheme
+          ? '/ecell-logo.png'
+          : '/ecell-logo-dark-ink.svg'
+      }
       alt={alt}
       onError={() => setHasImgError(true)}
       className={`${className} object-contain`}
@@ -78,3 +74,4 @@ export const ECellTaeRawImg: React.FC<{ className?: string; alt?: string }> = ({
     />
   );
 };
+

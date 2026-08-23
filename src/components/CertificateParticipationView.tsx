@@ -135,7 +135,7 @@ export const CertificateParticipationView = React.forwardRef<HTMLDivElement, Cer
                   <GraduationCapIcon className="w-8 h-8" />
                 </div>
               </div>
-              <ECellTaeLogo className="w-28 sm:w-32 h-auto" />
+              <ECellTaeLogo className="w-20 sm:w-24 h-auto max-h-18" />
             </div>
 
             {/* Main Content */}
@@ -217,181 +217,331 @@ export const CertificateParticipationView = React.forwardRef<HTMLDivElement, Cer
             </div>
           </div>
         ) : (
-          /* THEME 1: BUILT-IN 1:1 CANVA OFFICIAL DESIGN (Default High-Res Edition) */
-          <div className="relative w-full h-full flex flex-col justify-between p-7 sm:p-9 md:p-11 text-center">
-            {/* Navy & Gold Geometric Corner Borders */}
-            <div className="absolute top-0 left-0 w-44 h-44 pointer-events-none z-10">
-              <svg viewBox="0 0 160 160" className="w-full h-full">
-                <polygon points="0,0 160,0 120,30 0,30" fill="#0B1930" />
-                <polygon points="0,0 30,0 30,120 0,160" fill="#0B1930" />
-                <polygon points="0,0 120,0 0,120" fill="#0E2443" />
-                <polygon points="0,0 70,0 0,70" fill="#F59E0B" />
-                <polygon points="120,0 145,0 0,145 0,120" fill="#D97706" />
-                <line x1="28" y1="28" x2="135" y2="28" stroke="#FBBF24" strokeWidth="2.5" />
-                <line x1="28" y1="28" x2="28" y2="135" stroke="#FBBF24" strokeWidth="2.5" />
-                <polygon points="28,28 34,34 28,40 22,34" fill="#F59E0B" />
+          /* THEME 1: BUILT-IN 1:1 REFERENCE PDF DESIGN (Official Edition) */
+          <div className="relative w-full h-full flex flex-col justify-between px-8 sm:px-12 md:px-16 py-6 sm:py-8 md:py-9 text-center bg-white overflow-hidden">
+            {/* ==================== 1. SOPHISTICATED NAVY & GOLD BORDER & SIDE BACKGROUND DESIGN ==================== */}
+            <div className="absolute inset-0 pointer-events-none z-10">
+              <svg viewBox="0 0 1000 707" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  {/* Rich Liquid Metallic Gold Gradient */}
+                  <linearGradient id="goldGradCert" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#FFF2A3" />
+                    <stop offset="25%" stopColor="#F59E0B" />
+                    <stop offset="50%" stopColor="#D97706" />
+                    <stop offset="75%" stopColor="#FBBF24" />
+                    <stop offset="100%" stopColor="#92400E" />
+                  </linearGradient>
+                  <linearGradient id="goldGradCertLight" x1="100%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stopColor="#FEF3C7" />
+                    <stop offset="50%" stopColor="#F59E0B" />
+                    <stop offset="100%" stopColor="#B45309" />
+                  </linearGradient>
+                  {/* Deep Royal Navy Gradient */}
+                  <linearGradient id="navyGradCert" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stopColor="#0F2448" />
+                    <stop offset="45%" stopColor="#0B1A34" />
+                    <stop offset="100%" stopColor="#040A15" />
+                  </linearGradient>
+                  {/* Subtle Guilloche Pattern Grid */}
+                  <pattern id="certGuillocheGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+                    <path
+                      d="M 0 30 Q 15 10 30 30 T 60 30"
+                      stroke="#D97706"
+                      strokeWidth="0.5"
+                      strokeOpacity="0.12"
+                      fill="none"
+                    />
+                    <path
+                      d="M 0 30 Q 15 50 30 30 T 60 30"
+                      stroke="#0F2448"
+                      strokeWidth="0.5"
+                      strokeOpacity="0.08"
+                      fill="none"
+                    />
+                    <circle cx="30" cy="30" r="12" stroke="#F59E0B" strokeWidth="0.4" strokeOpacity="0.09" fill="none" />
+                  </pattern>
+                </defs>
+
+                {/* ===== SUBTLE LUXURY BACKGROUND TEXTURE ALONG SIDE FLANKS ===== */}
+                <rect x="0" y="0" width="160" height="707" fill="url(#certGuillocheGrid)" />
+                <rect x="840" y="0" width="160" height="707" fill="url(#certGuillocheGrid)" />
+
+                {/* ===== LEFT FLANK SIDE BACKGROUND FLOURISHES ===== */}
+                {/* Outer Left Edge Deep Navy Spine Ribbon */}
+                <path
+                  d="M 0 0 L 22 0 L 22 707 L 0 707 Z"
+                  fill="url(#navyGradCert)"
+                />
+                {/* Left Edge Thin Gold Pinstripe Track */}
+                <line x1="22" y1="0" x2="22" y2="707" stroke="url(#goldGradCert)" strokeWidth="2.5" />
+                <line x1="26" y1="30" x2="26" y2="677" stroke="url(#goldGradCertLight)" strokeWidth="0.8" strokeDasharray="6,4" />
+
+                {/* Mid-Left Ornamental Accent Chevron Cluster */}
+                <g transform="translate(14, 353)" fill="url(#goldGradCert)">
+                  <polygon points="0,-24 8,-16 0,-8" />
+                  <polygon points="0,-10 11,0 0,10" />
+                  <polygon points="0,8 8,16 0,24" />
+                </g>
+
+                {/* ===== RIGHT FLANK SIDE BACKGROUND FLOURISHES ===== */}
+                {/* Outer Right Edge Deep Navy Spine Ribbon */}
+                <path
+                  d="M 978 0 L 1000 0 L 1000 707 L 978 707 Z"
+                  fill="url(#navyGradCert)"
+                />
+                {/* Right Edge Thin Gold Pinstripe Track */}
+                <line x1="978" y1="0" x2="978" y2="707" stroke="url(#goldGradCert)" strokeWidth="2.5" />
+                <line x1="974" y1="30" x2="974" y2="677" stroke="url(#goldGradCertLight)" strokeWidth="0.8" strokeDasharray="6,4" />
+
+                {/* Mid-Right Ornamental Accent Chevron Cluster */}
+                <g transform="translate(986, 353)" fill="url(#goldGradCert)">
+                  <polygon points="0,-24 -8,-16 0,-8" />
+                  <polygon points="0,-10 -11,0 0,10" />
+                  <polygon points="0,8 -8,16 0,24" />
+                </g>
+
+                {/* ===== TOP-LEFT FLUID SWIRLING NAVY & GOLD CORNER WAVES ===== */}
+                <path
+                  d="M 0 0 L 110 0 C 78 6, 36 28, 24 64 C 14 96, 8 124, 0 148 Z"
+                  fill="url(#navyGradCert)"
+                />
+                <path
+                  d="M 0 0 L 128 0 C 92 10, 48 38, 32 78 C 22 106, 12 134, 0 160 L 0 148 C 8 124, 14 96, 24 64 C 36 28, 78 6, 110 0 Z"
+                  fill="url(#goldGradCert)"
+                />
+                <path
+                  d="M 0 0 L 144 0 C 104 12, 58 44, 40 88 C 28 116, 16 144, 0 172 L 0 160 C 12 134, 22 106, 32 78 C 48 38, 92 10, 128 0 Z"
+                  fill="url(#navyGradCert)"
+                />
+                <path
+                  d="M 0 0 L 158 0 C 116 15, 68 52, 48 98 C 34 128, 22 156, 0 184 L 0 172 C 16 144, 28 116, 40 88 C 58 44, 104 12, 144 0 Z"
+                  fill="url(#goldGradCert)"
+                />
+                <path
+                  d="M 0 0 L 170 0 C 126 18, 76 58, 54 108 C 40 138, 26 168, 0 196"
+                  stroke="url(#goldGradCertLight)"
+                  strokeWidth="1.8"
+                />
+
+                {/* ===== TOP-RIGHT ANGULAR GEOMETRIC NAVY & GOLD CORNER ===== */}
+                <polygon
+                  points="1000,0 918,0 1000,82"
+                  fill="url(#navyGradCert)"
+                />
+                <polygon
+                  points="1000,0 898,0 1000,102 1000,88 912,0"
+                  fill="url(#goldGradCert)"
+                />
+                <polygon
+                  points="1000,0 880,0 1000,120 1000,106 894,0"
+                  fill="url(#navyGradCert)"
+                />
+                <polygon
+                  points="1000,0 862,0 1000,138 1000,124 876,0"
+                  fill="url(#goldGradCert)"
+                />
+                <polyline
+                  points="982,14 948,14 982,48"
+                  stroke="url(#goldGradCertLight)"
+                  strokeWidth="1.6"
+                />
+
+                {/* ===== BOTTOM-LEFT ANGULAR & CURVED NAVY & GOLD CORNER ===== */}
+                <polygon
+                  points="0,707 0,625 82,707"
+                  fill="url(#navyGradCert)"
+                />
+                <polygon
+                  points="0,707 0,605 102,707 88,707 0,619"
+                  fill="url(#goldGradCert)"
+                />
+                <polygon
+                  points="0,707 0,587 120,707 106,707 0,601"
+                  fill="url(#navyGradCert)"
+                />
+                <polygon
+                  points="0,707 0,569 138,707 124,707 0,583"
+                  fill="url(#goldGradCert)"
+                />
+                <polyline
+                  points="18,693 52,693 18,659"
+                  stroke="url(#goldGradCertLight)"
+                  strokeWidth="1.6"
+                />
+
+                {/* ===== BOTTOM-RIGHT FLUID SWIRLING NAVY & GOLD CORNER WAVES ===== */}
+                <path
+                  d="M 1000 707 L 890 707 C 922 701, 964 679, 976 643 C 986 611, 992 583, 1000 559 Z"
+                  fill="url(#navyGradCert)"
+                />
+                <path
+                  d="M 1000 707 L 872 707 C 908 697, 952 669, 968 629 C 978 601, 988 573, 1000 547 L 1000 559 C 992 583, 986 611, 976 643 C 964 679, 922 701, 890 707 Z"
+                  fill="url(#goldGradCert)"
+                />
+                <path
+                  d="M 1000 707 L 856 707 C 896 695, 942 663, 960 619 C 972 591, 984 563, 1000 535 L 1000 547 C 988 573, 978 601, 968 629 C 952 669, 908 697, 872 707 Z"
+                  fill="url(#navyGradCert)"
+                />
+                <path
+                  d="M 1000 707 L 842 707 C 884 692, 932 655, 952 609 C 966 579, 978 551, 1000 523 L 1000 535 C 984 563, 972 591, 960 619 C 942 663, 896 695, 856 707 Z"
+                  fill="url(#goldGradCert)"
+                />
+                <path
+                  d="M 1000 707 L 830 707 C 874 689, 924 649, 946 599 C 960 569, 974 539, 1000 511"
+                  stroke="url(#goldGradCertLight)"
+                  strokeWidth="1.8"
+                />
+
+                {/* ===== INNER DOUBLE RECTANGULAR METALLIC GOLD FRAME ===== */}
+                <rect
+                  x="30"
+                  y="20"
+                  width="940"
+                  height="667"
+                  stroke="url(#goldGradCert)"
+                  strokeWidth="2.2"
+                  fill="none"
+                />
+                <rect
+                  x="36"
+                  y="26"
+                  width="928"
+                  height="655"
+                  stroke="url(#goldGradCertLight)"
+                  strokeWidth="0.9"
+                  fill="none"
+                />
+
+                {/* ===== FOUR HERALDIC CORNER KNOT ACCENTS ===== */}
+                {/* Top-Left Corner Motif */}
+                <g transform="translate(36, 26)" stroke="url(#goldGradCert)" strokeWidth="1.5" fill="none">
+                  <path d="M 0 16 L 16 16 L 16 0" />
+                  <circle cx="16" cy="16" r="2.5" fill="#D97706" />
+                </g>
+                {/* Top-Right Corner Motif */}
+                <g transform="translate(964, 26)" stroke="url(#goldGradCert)" strokeWidth="1.5" fill="none">
+                  <path d="M 0 16 L -16 16 L -16 0" />
+                  <circle cx="-16" cy="16" r="2.5" fill="#D97706" />
+                </g>
+                {/* Bottom-Left Corner Motif */}
+                <g transform="translate(36, 681)" stroke="url(#goldGradCert)" strokeWidth="1.5" fill="none">
+                  <path d="M 0 -16 L 16 -16 L 16 0" />
+                  <circle cx="16" cy="-16" r="2.5" fill="#D97706" />
+                </g>
+                {/* Bottom-Right Corner Motif */}
+                <g transform="translate(964, 681)" stroke="url(#goldGradCert)" strokeWidth="1.5" fill="none">
+                  <path d="M 0 -16 L -16 -16 L -16 0" />
+                  <circle cx="-16" cy="-16" r="2.5" fill="#D97706" />
+                </g>
               </svg>
             </div>
 
-            <div className="absolute top-0 right-0 w-44 h-44 pointer-events-none z-10">
-              <svg viewBox="0 0 160 160" className="w-full h-full">
-                <polygon points="160,0 0,0 40,30 160,30" fill="#0B1930" />
-                <polygon points="160,0 130,0 130,120 160,160" fill="#0B1930" />
-                <polygon points="160,0 40,0 160,120" fill="#0E2443" />
-                <polygon points="160,0 90,0 160,70" fill="#F59E0B" />
-                <polygon points="40,0 15,0 160,145 160,120" fill="#D97706" />
-                <line x1="132" y1="28" x2="25" y2="28" stroke="#FBBF24" strokeWidth="2.5" />
-                <line x1="132" y1="28" x2="132" y2="135" stroke="#FBBF24" strokeWidth="2.5" />
-                <polygon points="132,28 138,34 132,40 126,34" fill="#F59E0B" />
-              </svg>
-            </div>
-
-            <div className="absolute bottom-0 left-0 w-44 h-44 pointer-events-none z-10">
-              <svg viewBox="0 0 160 160" className="w-full h-full">
-                <polygon points="0,160 160,160 120,130 0,130" fill="#0B1930" />
-                <polygon points="0,160 30,160 30,40 0,0" fill="#0B1930" />
-                <polygon points="0,160 120,160 0,40" fill="#0E2443" />
-                <polygon points="0,160 70,160 0,90" fill="#F59E0B" />
-                <polygon points="120,160 145,160 0,15 0,40" fill="#D97706" />
-                <line x1="28" y1="132" x2="135" y2="132" stroke="#FBBF24" strokeWidth="2.5" />
-                <line x1="28" y1="132" x2="28" y2="25" stroke="#FBBF24" strokeWidth="2.5" />
-                <polygon points="28,132 34,126 28,120 22,126" fill="#F59E0B" />
-              </svg>
-            </div>
-
-            <div className="absolute bottom-0 right-0 w-44 h-44 pointer-events-none z-10">
-              <svg viewBox="0 0 160 160" className="w-full h-full">
-                <polygon points="160,160 0,160 40,130 160,130" fill="#0B1930" />
-                <polygon points="160,160 130,160 130,40 160,0" fill="#0B1930" />
-                <polygon points="160,160 40,160 160,40" fill="#0E2443" />
-                <polygon points="160,160 90,160 160,90" fill="#F59E0B" />
-                <polygon points="40,160 15,160 160,15 160,40" fill="#D97706" />
-                <line x1="132" y1="132" x2="25" y2="132" stroke="#FBBF24" strokeWidth="2.5" />
-                <line x1="132" y1="132" x2="132" y2="25" stroke="#FBBF24" strokeWidth="2.5" />
-                <polygon points="132,132 138,126 132,120 126,126" fill="#F59E0B" />
-              </svg>
-            </div>
-
-            {/* Inner Gold Borders */}
-            <div className="absolute inset-5 sm:inset-6 md:inset-7 border-2 border-amber-500/80 pointer-events-none z-10" />
-            <div className="absolute inset-7 sm:inset-8 md:inset-9 border border-amber-400/40 pointer-events-none z-10" />
-
-            {/* Subtle Guilloche Pattern */}
-            <div
-              className="absolute inset-0 pointer-events-none opacity-30"
-              style={{
-                backgroundImage: `radial-gradient(#F59E0B 0.75px, transparent 0.75px), radial-gradient(#1E3A8A 0.5px, #FFFFFF 0.5px)`,
-                backgroundSize: '24px 24px',
-                backgroundPosition: '0 0, 12px 12px',
-              }}
-            />
-
-            {/* Header row: Left Logo, Center Cap, Right Logo */}
-            <div className="relative z-20 flex items-center justify-between px-2 sm:px-6">
-              <div className="flex items-center justify-center w-28 sm:w-36">
-                <KjeiLogo className="w-24 sm:w-28 h-auto" />
+            {/* ==================== 2. HEADER ROW: KJEI LOGO, GRADUATION CAP & BOOK, E-CELL LOGO ==================== */}
+            <div className="relative z-20 flex items-center justify-between px-6 sm:px-10 pt-2 sm:pt-3">
+              {/* Left: KJEI Crest Logo */}
+              <div className="flex items-center justify-start w-24 sm:w-28">
+                <KjeiLogo className="w-18 sm:w-22 h-auto max-h-18 sm:max-h-20" />
               </div>
 
+              {/* Center: Graduation Cap & Golden Open Book */}
               <div className="flex flex-col items-center justify-center">
-                <GraduationCapIcon className="w-16 sm:w-20 h-auto" />
+                <GraduationCapIcon className="w-18 sm:w-22 md:w-24 h-auto" />
               </div>
 
-              <div className="flex items-center justify-center w-28 sm:w-36">
-                <ECellTaeLogo className="w-28 sm:w-32 h-auto" />
+              {/* Right: Official E-Cell TAE Logo */}
+              <div className="flex items-center justify-end w-24 sm:w-28">
+                <ECellTaeLogo className="w-18 sm:w-22 h-auto max-h-16 sm:max-h-18" />
               </div>
             </div>
 
-            {/* Certificate Main Headings */}
-            <div className="relative z-20 my-auto py-1 sm:py-2">
-              <h1 className="font-playfair text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-wider text-[#143240] uppercase">
+            {/* ==================== 3. CERTIFICATE HEADINGS & RECIPIENT ==================== */}
+            <div className="relative z-20 my-auto py-1 sm:py-2 flex flex-col items-center justify-center text-center">
+              {/* Main Heading: CERTIFICATE */}
+              <h1 className="font-montserrat text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-[0.14em] text-[#0F172A] uppercase">
                 CERTIFICATE
               </h1>
-              <div className="mt-1 flex items-center justify-center gap-3">
-                <div className="h-[1.5px] w-12 sm:w-20 bg-amber-400/80" />
-                <span className="font-montserrat text-xs sm:text-sm md:text-base font-bold tracking-[0.35em] text-slate-800 uppercase">
+
+              {/* Subheading: OF PARTICIPATION */}
+              <div className="mt-0.5 sm:mt-1">
+                <span className="font-montserrat text-[11px] sm:text-xs md:text-sm font-bold tracking-[0.3em] text-[#1E293B] uppercase">
                   OF PARTICIPATION
                 </span>
-                <div className="h-[1.5px] w-12 sm:w-20 bg-amber-400/80" />
               </div>
 
-              <div className="mt-4 sm:mt-5 font-playfair italic text-sm sm:text-base text-slate-700">
+              {/* Lead-in Line */}
+              <div className="mt-2 sm:mt-2.5 font-serif italic text-xs sm:text-sm md:text-base text-[#334155] font-medium">
                 This certificate is presented to:
               </div>
 
-              {/* Recipient Name Area */}
-              <div className="my-2 sm:my-3">
+              {/* Recipient Name Display */}
+              <div className="my-1.5 sm:my-2 min-h-[34px] flex items-center justify-center">
                 <span
                   style={{
-                    fontFamily: coords.nameFontFamily,
-                    color: coords.nameColor,
+                    fontFamily: coords.nameFontFamily || 'Cinzel, serif',
+                    color: coords.nameColor || '#0F172A',
                   }}
-                  className="inline-block px-8 py-1 text-2xl sm:text-3xl md:text-4xl font-bold tracking-wide"
+                  className="inline-block px-4 py-0.5 text-2xl sm:text-3xl md:text-[32px] font-extrabold tracking-wide text-slate-900"
                 >
                   {recipientName || 'Participant Name'}
                 </span>
               </div>
 
-              {/* Gold Diamond Center Accent */}
-              <div className="flex items-center justify-center gap-2 my-1">
-                <div className="w-2 h-2 rotate-45 bg-amber-500" />
-              </div>
-
-              {/* Event Description */}
-              <p className="max-w-2xl mx-auto font-montserrat text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed px-4">
-                for participating in <strong className="font-bold text-slate-900">IGNITION-T3 – Eureka Pitch Perfect</strong> and for presenting an innovative idea with creativity, confidence, and enthusiasm.
+              {/* Participation Citation Paragraph (Exact ditto from PDF) */}
+              <p className="max-w-xl sm:max-w-2xl mx-auto font-serif text-[11px] sm:text-xs md:text-[13.5px] text-[#1E293B] leading-relaxed px-4 font-normal">
+                for participating in <strong className="font-bold text-[#0F172A]">IGNITION-T3 – Eureka Pitch Perfect</strong> and for presenting an innovative idea with creativity, confidence, and enthusiasm.
               </p>
             </div>
 
-            {/* Signatures & Footer Area */}
-            <div className="relative z-20 w-full mt-2">
-              <div className="grid grid-cols-3 gap-2 sm:gap-4 items-end px-2 sm:px-6">
-                {/* Signature 1 */}
+            {/* ==================== 4. THREE SIGNATURE COLUMNS (Exact from PDF) ==================== */}
+            <div className="relative z-20 w-full pb-1 sm:pb-2">
+              <div className="grid grid-cols-3 gap-2 sm:gap-6 items-end px-3 sm:px-8">
+                {/* Column 1: PROF. GULNAZ THAKUR */}
                 <div className="flex flex-col items-center text-center">
-                  <div className="h-12 sm:h-14 flex items-center justify-center">
-                    <SignatureGulnaz className="w-28 sm:w-36 h-auto" />
+                  <div className="h-9 sm:h-11 flex items-center justify-center mb-1">
+                    <SignatureGulnaz className="w-22 sm:w-28 h-auto" />
                   </div>
-                  <div className="w-4/5 h-[1.5px] bg-slate-900/70 mb-1" />
-                  <div className="font-montserrat text-[10px] sm:text-xs font-bold text-slate-900 tracking-tight uppercase">
+                  <div className="w-full max-w-[130px] sm:max-w-[150px] h-[1.5px] bg-[#1E293B] mb-1" />
+                  <div className="font-montserrat text-[9px] sm:text-[11px] font-bold text-[#1E293B] tracking-tight uppercase">
                     PROF.GULNAZ THAKUR
                   </div>
-                  <div className="font-montserrat text-[8px] sm:text-[9.5px] text-slate-700 font-semibold tracking-tight">
+                  <div className="font-montserrat text-[7.5px] sm:text-[9px] text-[#334155] font-bold tracking-tight uppercase">
                     E-CELL COORDINATOR
                   </div>
-                  <div className="font-montserrat text-[8px] sm:text-[9.5px] text-slate-600 font-medium tracking-tight">
+                  <div className="font-montserrat text-[7px] sm:text-[8.5px] text-[#475569] font-semibold tracking-tight uppercase">
                     FACULTY ADVISOR
                   </div>
                 </div>
 
-                {/* Signature 2 */}
+                {/* Column 2: Dr. Pratima Patil */}
                 <div className="flex flex-col items-center text-center">
-                  <div className="h-12 sm:h-14 flex items-center justify-center">
-                    <SignaturePratima className="w-28 sm:w-36 h-auto" />
+                  <div className="h-9 sm:h-11 flex items-center justify-center mb-1">
+                    <SignaturePratima className="w-22 sm:w-28 h-auto" />
                   </div>
-                  <div className="w-4/5 h-[1.5px] bg-slate-900/70 mb-1" />
-                  <div className="font-montserrat text-[10px] sm:text-xs font-bold text-slate-900 tracking-tight">
+                  <div className="w-full max-w-[130px] sm:max-w-[150px] h-[1.5px] bg-[#1E293B] mb-1" />
+                  <div className="font-montserrat text-[9px] sm:text-[11px] font-bold text-[#1E293B] tracking-tight">
                     Dr.Pratima patil
                   </div>
-                  <div className="font-montserrat text-[8px] sm:text-[9.5px] text-slate-700 font-semibold tracking-tight">
+                  <div className="font-montserrat text-[7.5px] sm:text-[9px] text-[#334155] font-bold tracking-tight">
                     H.O.D( IT)
                   </div>
-                  <div className="font-montserrat text-[8px] sm:text-[9.5px] text-slate-600 font-medium tracking-tight">
+                  <div className="font-montserrat text-[7px] sm:text-[8.5px] text-[#475569] font-semibold tracking-tight uppercase">
                     E-CELL MENTOR
                   </div>
                 </div>
 
-                {/* Signature 3 */}
+                {/* Column 3: Dr. R.J Patil */}
                 <div className="flex flex-col items-center text-center">
-                  <div className="h-12 sm:h-14 flex items-center justify-center">
-                    <SignaturePatil className="w-28 sm:w-36 h-auto" />
+                  <div className="h-9 sm:h-11 flex items-center justify-center mb-1">
+                    <SignaturePatil className="w-22 sm:w-28 h-auto" />
                   </div>
-                  <div className="w-4/5 h-[1.5px] bg-slate-900/70 mb-1" />
-                  <div className="font-montserrat text-[10px] sm:text-xs font-bold text-slate-900 tracking-tight">
+                  <div className="w-full max-w-[130px] sm:max-w-[150px] h-[1.5px] bg-[#1E293B] mb-1" />
+                  <div className="font-montserrat text-[9px] sm:text-[11px] font-bold text-[#1E293B] tracking-tight">
                     Dr.R.J Patil
                   </div>
-                  <div className="font-montserrat text-[8px] sm:text-[9.5px] text-slate-700 font-semibold tracking-tight">
+                  <div className="font-montserrat text-[7.5px] sm:text-[9px] text-[#334155] font-bold tracking-tight">
                     Principle
                   </div>
-                  <div className="font-montserrat text-[8px] sm:text-[9.5px] text-slate-600 font-medium tracking-tight">
+                  <div className="font-montserrat text-[7px] sm:text-[8.5px] text-[#475569] font-semibold tracking-tight uppercase">
                     E-CELL MENTOR
                   </div>
                 </div>
