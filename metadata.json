@@ -1,0 +1,6 @@
+{
+  "name": "E-Cell TAE Certificate Distribution Portal",
+  "description": "Verification and certificate generation portal for IGNITION-T3 Participation and Volunteer certificates with dedicated admin whitelist management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
